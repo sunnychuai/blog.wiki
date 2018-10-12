@@ -76,6 +76,8 @@ myFileReader(file,function(result,file){
     }
 });
 ```
+### XMLHttpRequest 对象
+[XMLHttpRequest 对象](https://github.com/sunnychuai/blog/wiki/XMLHttpRequest%E7%9A%84%E7%9B%B8%E5%85%B3%E5%B1%9E%E6%80%A7%E3%80%81%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BA%8B%E4%BB%B6)
 
 ### ProgressEvent 进度事件
 
