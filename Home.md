@@ -1,1 +1,3 @@
-Welcome to the blog wiki!
+## 20181012
+- [ XMLHttpRequest的相关属性、方法及事件](https://github.com/sunnychuai/blog/wiki/XMLHttpRequest%E7%9A%84%E7%9B%B8%E5%85%B3%E5%B1%9E%E6%80%A7%E3%80%81%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BA%8B%E4%BB%B6)
+- [HTML5 拖拽、点击选择文件 实现进度多文件上传](https://github.com/sunnychuai/blog/wiki/HTML5-%E6%8B%96%E6%8B%BD%E3%80%81%E7%82%B9%E5%87%BB%E9%80%89%E6%8B%A9%E6%96%87%E4%BB%B6---%E5%AE%9E%E7%8E%B0%E8%BF%9B%E5%BA%A6%E5%A4%9A%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0)
