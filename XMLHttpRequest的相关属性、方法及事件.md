@@ -100,7 +100,7 @@ responseType不为 '' 或 'document' 时读取会触发异常
 | onload             | 请求成功且完成时触发，所谓成功，是指从服务器获取到信息（不管是状态码是否为200） |
 | onloadend          | 请求结束时触发，包括abort、error、timeout等情况也会触发。    |
 | onabort            | 调用abort()后触发                                            |
-| onerror            | 遇到网络问题Network Error时触发，非网络层级别的问题，如状态码为4xx、5xx时，不触发。 |
+| onerror            | 遇到网络问题Network Error时触发，非网络层级别的问题，如状态码为4xx、5xx时不触发。 |
 | ontimeout          | 当timeout不为0，超过timeout设置的时长，请求尚未结束，则触发。timeout的计算时长时以onloadstart开始（亦可认为从调用send()开始） |
 
 所以，onreadystatechange、onloadstart、onloadend这三个事件，在调用send()后时一定会触发的。
